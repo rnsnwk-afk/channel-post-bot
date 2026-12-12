@@ -1,4 +1,16 @@
-# postbot
+<div align="center">
+
+# Channel Post Bot
+
+**Постинг в канал: фото и 4 вопроса, бот оформляет и публикует пост**
+
+![Python](https://img.shields.io/badge/Python%203.11+-3776AB?logo=python&logoColor=white)
+![aiogram 3](https://img.shields.io/badge/aiogram%203-2CA5E0?logo=telegram&logoColor=white)
+![License: MIT](https://img.shields.io/badge/license-MIT-green)
+
+</div>
+
+## О проекте
 
 Бот-постер в Telegram-канал. Присылаешь фото → отвечаешь на 4 вопроса → бот публикует пост.
 
